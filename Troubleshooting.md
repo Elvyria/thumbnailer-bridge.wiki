@@ -1,4 +1,3 @@
-# Troubleshooting
 This page contains some tips to help you resolve issues with thumbnails.
 
 First thing to check is if the format is detected properly.  
