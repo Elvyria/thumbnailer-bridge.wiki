@@ -1,7 +1,7 @@
 Welcome to the wiki! Here you will, hopefully, find some useful information.
 
-* [Troubleshooting](../Troubleshooting)
-* [Integrations](../Integrations)
+* [Troubleshooting](Troubleshooting)
+* [Integrations](Integrations)
 
 List of specifications that were used in project:
 * [Thumbnail Managing Standard](https://specifications.freedesktop.org/thumbnail-spec/thumbnail-spec-latest.html)
