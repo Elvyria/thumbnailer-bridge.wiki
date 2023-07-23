@@ -10,7 +10,7 @@ Sometimes epub's are not packed properly, they're essentially just zip files.
 
 Let's extract contents first.
 ```sh
-unzip -d <FILE> -d tmp && cd tmp
+unzip <FILE> -d tmp && cd tmp
 ```
 
 Create `mimetype` file inside.
